@@ -1,6 +1,6 @@
 # basic_flutter
 
-A new Flutter project.
+Private Repo for learning basic Flutter
 
 ## Getting Started
 
