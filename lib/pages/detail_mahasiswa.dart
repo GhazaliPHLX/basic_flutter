@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
+// import 'package:flutter/material.dart';
 
-class DetailMahasiswaPage extends StatefulWidget{
-  const DetailMahasiswaPage({super.key})
-}
+// class DetailMahasiswaPage extends StatefulWidget{
+//   const DetailMahasiswaPage({super.key})
+// }

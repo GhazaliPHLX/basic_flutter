@@ -1,3 +1,4 @@
+import 'package:basic_flutter/pages/grid_products.dart';
 import 'package:basic_flutter/pages/list_mahasiswa.dart';
 import 'package:flutter/material.dart';
 
@@ -22,6 +23,7 @@ class MyApp extends StatelessWidget {
       routes: {
         '/': (context) => const HomePage(title: 'Basic Flutter'),
         '/mahasiswa': (context) => const ListMahasiswaPage(),
+        '/products': (context) => const ProductPage(),
       },
     );
   }
@@ -51,6 +53,12 @@ class HomePage extends StatelessWidget {
                 Navigator.pushNamed(context, '/mahasiswa');
               },
               child: const Text('List Mahasiswa'),
+            ),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.pushNamed(context, '/products');
+              },
+              child: const Text('List Product'),
             ),
           ],
         ),
