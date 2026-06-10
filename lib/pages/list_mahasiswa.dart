@@ -108,6 +108,13 @@ class _ListMahasiswaPageState extends State<ListMahasiswaPage> {
               mahasiswa.nim,
               style: TextStyle(color: Colors.grey[600]),
             ),
+            onTap: () {
+              Navigator.pushNamed(
+                context,
+                '/detail-mahasiswa',
+                arguments: mahasiswa,
+              );
+            },
           );
         },
       ),
