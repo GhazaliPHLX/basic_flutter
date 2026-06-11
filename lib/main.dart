@@ -1,3 +1,4 @@
+import 'package:basic_flutter/pages/avatar_detail.dart';
 import 'package:basic_flutter/pages/detail_mahasiswa.dart';
 import 'package:basic_flutter/pages/grid_products.dart';
 import 'package:basic_flutter/pages/list_mahasiswa.dart';
@@ -26,6 +27,7 @@ class MyApp extends StatelessWidget {
         '/mahasiswa': (context) => const ListMahasiswaPage(),
         '/detail-mahasiswa': (context) => const DetailMahasiswaPage(),
         '/products': (context) => const ProductPage(),
+        '/avatar': (context) => const AvatarPage(),
       },
     );
   }

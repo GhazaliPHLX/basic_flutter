@@ -27,7 +27,20 @@ class _DetailMahasiswaPageState extends State<DetailMahasiswaPage> {
           children: [
             Row(
               children: [
-                Icon(Icons.account_circle, color: Colors.blue, size: 120),
+                GestureDetector(
+                  onTap: () {
+                    Navigator.pushReplacementNamed(
+                      context,
+                      '/avatar',
+                      arguments: mahasiswa,
+                    );
+                  },
+                  child: Icon(
+                    Icons.account_circle,
+                    color: Colors.blue,
+                    size: 120,
+                  ),
+                ),
                 const SizedBox(width: 12),
                 Column(
                   crossAxisAlignment: .start,
