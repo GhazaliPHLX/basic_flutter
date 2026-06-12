@@ -1,5 +1,6 @@
 import 'package:basic_flutter/pages/avatar_detail.dart';
 import 'package:basic_flutter/pages/detail_mahasiswa.dart';
+import 'package:basic_flutter/pages/form_page.dart';
 import 'package:basic_flutter/pages/grid_products.dart';
 import 'package:basic_flutter/pages/list_mahasiswa.dart';
 import 'package:flutter/material.dart';
@@ -28,6 +29,7 @@ class MyApp extends StatelessWidget {
         '/detail-mahasiswa': (context) => const DetailMahasiswaPage(),
         '/products': (context) => const ProductPage(),
         '/avatar': (context) => const AvatarPage(),
+        '/form': (context) => const FormPage(),
       },
     );
   }
@@ -63,6 +65,12 @@ class HomePage extends StatelessWidget {
                 Navigator.pushNamed(context, '/products');
               },
               child: const Text('List Product'),
+            ),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.pushNamed(context, '/form');
+              },
+              child: const Text('Form Page'),
             ),
           ],
         ),
