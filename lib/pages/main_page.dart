@@ -124,6 +124,13 @@ class _MainPageState extends State<MainPage> {
                 Navigator.pushNamed(context, "/form");
               },
             ),
+            ListTile(
+              leading: Icon(Icons.integration_instructions_sharp),
+              title: Text("Interaksi Page"),
+              onTap: () {
+                Navigator.pushNamed(context, "/interaksi");
+              },
+            ),
           ],
         ),
       ),

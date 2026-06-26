@@ -2,6 +2,7 @@ import 'package:basic_flutter/pages/avatar_detail.dart';
 import 'package:basic_flutter/pages/detail_mahasiswa.dart';
 import 'package:basic_flutter/pages/form_page.dart';
 import 'package:basic_flutter/pages/grid_products.dart';
+import 'package:basic_flutter/pages/interaksi_page.dart';
 import 'package:basic_flutter/pages/list_mahasiswa.dart';
 import 'package:basic_flutter/pages/main_page.dart';
 import 'package:flutter/material.dart';
@@ -32,6 +33,7 @@ class MyApp extends StatelessWidget {
         '/avatar': (context) => const AvatarPage(),
         '/form': (context) => const FormPage(),
         '/home': (context) => const MainPage(),
+        '/interaksi': (context) => const InteraksiPage(),
       },
     );
   }
