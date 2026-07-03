@@ -131,6 +131,13 @@ class _MainPageState extends State<MainPage> {
                 Navigator.pushNamed(context, "/interaksi");
               },
             ),
+            ListTile(
+              leading: Icon(Icons.watch_later_outlined),
+              title: Text("Onboard Test"),
+              onTap: () {
+                Navigator.pushNamed(context, "/onboard");
+              },
+            ),
           ],
         ),
       ),

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 class DummyPage extends StatelessWidget {
+  const DummyPage({super.key});
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -9,9 +10,7 @@ class DummyPage extends StatelessWidget {
         child: Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              const Text("Dummy"),
-            ],
+            children: [const Text("Dummy")],
           ),
         ),
       ),
