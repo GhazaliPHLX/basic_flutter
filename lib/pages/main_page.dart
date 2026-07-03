@@ -1,5 +1,6 @@
 import 'package:basic_flutter/pages/dummy_page.dart';
 import 'package:flutter/material.dart';
+import 'package:basic_flutter/main.dart';
 
 class MainPage extends StatefulWidget {
   const MainPage({super.key});
@@ -132,10 +133,31 @@ class _MainPageState extends State<MainPage> {
               },
             ),
             ListTile(
+              leading: Icon(Icons.integration_instructions_sharp),
+              title: Text("Login Page"),
+              onTap: () {
+                Navigator.pushNamed(context, "/login");
+              },
+            ),
+            ListTile(
               leading: Icon(Icons.watch_later_outlined),
               title: Text("Onboard Test"),
               onTap: () {
                 Navigator.pushNamed(context, "/onboard");
+              },
+            ),
+            ListTile(
+              leading: Icon(Icons.watch_later_outlined),
+              title: Text("First Launch Reset Button"),
+              onTap: () async {
+                await sharedPrefs.setBool('is_first_launch', true);
+              },
+            ),
+            ListTile(
+              leading: Icon(Icons.watch_later_outlined),
+              title: Text("Log Out Button"),
+              onTap: () async {
+                await sharedPrefs.setBool('is_login', true);
               },
             ),
           ],

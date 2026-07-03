@@ -1,4 +1,4 @@
-import 'package:basic_flutter/models/onboard_model.dart';
+import 'package:basic_flutter/main.dart';
 import 'package:flutter/material.dart';
 
 class OnboardingPage extends StatefulWidget {
@@ -22,15 +22,53 @@ class _OnboardingPageState extends State<OnboardingPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Container(
-        padding: const EdgeInsets.only(bottom: 80),
-        child: PageView.builder(
-          controller: _pageController,
-          itemCount: onboardingPages.length,
-          itemBuilder: (context, index) {
-            // final page = onboardingPages[index];
-            return Padding(padding: const EdgeInsets.all(40.0));
-          },
+      body: SafeArea(
+        child: Center(
+          child: Column(
+            crossAxisAlignment: .center,
+            children: [
+              Padding(padding: EdgeInsets.all(16)),
+              const Text("MyApp", style: TextStyle(fontSize: 24)),
+              const SizedBox(height: 16),
+              ClipRRect(
+                borderRadius: .circular(20.0),
+                child: Image.asset(
+                  'assets/images/onboardImage.jpg',
+                  width: 350,
+                  fit: BoxFit.contain,
+                ),
+              ),
+              const SizedBox(height: 16),
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 24.0),
+                child: GestureDetector(
+                  onTap: () async {
+                    sharedPrefs.setBool('is_first_launch', false);
+
+                    if (context.mounted) {
+                      Navigator.pushReplacementNamed(context, '/login');
+                    }
+                  },
+                  child: Container(
+                    width: double.infinity,
+                    padding: const EdgeInsets.symmetric(vertical: 16.0),
+                    decoration: BoxDecoration(
+                      color: Colors.blueAccent,
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    child: const Text(
+                      "Lanjutkan",
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        color: Colors.white,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
         ),
       ),
     );
